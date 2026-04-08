@@ -66,11 +66,6 @@
 ### Mobile List Cards (Porter & Sellers)
 - 📱 **Card-based mobile lists** — Porter and Sellers app list screens render readable mobile card layouts instead of horizontal-scrolling data tables.
 
-### Ad Attribution Tracking
-- 🔵 **Ad Click ID tracking** — click ID from Meta ad links captured on admin panel load and sent with the registration event, enabling accurate ad-to-signup attribution.
-- 🟢 **Browser ID tracking** — browser identity from Meta Pixel stored and sent alongside the click ID at registration for server-side deduplication and improved conversion accuracy (~9% improvement).
-- Both tokens cleared after successful registration (one-time use).
-
 ---
 
 ## GST Engine, UI Theming Foundation & OTA — March 2026
@@ -141,7 +136,6 @@
 | **Payment methods** | Online Payment Gateway + Cash on Delivery |
 | **OTA updates** | Patch delivery — ship fixes without app store review |
 | **GST engine** | Two modes, per-item rates, immutable order snapshots |
-| **Ad attribution** | Click ID + Browser ID tracking on registration |
 
 ---
 
