@@ -3,6 +3,49 @@
 > Multi-tenant e-commerce platform — white-label ready for any brand.
 
 ---
+# Version 2.1
+
+> **Released:** May 2026 – May 2026
+> A service-booking focused update. Smarter seller workflows, clearer visit timelines, stronger reminder reliability, and a more responsive dashboard experience across the platform.
+
+---
+
+## Service Bookings, Seller Experience & Reliability — May 2026
+
+### Seller Booking Experience
+- 📅 **Scheduled service bookings** — sellers can now manage appointment-style orders with clearer timing, visit flow, and booking-specific actions.
+- 🧭 **Visit journey improvements** — seller booking lifecycle is easier to follow with clearer progression from accepted booking to completed service.
+- 🏷 **Booking-first labels** — service-based seller experiences now consistently use booking language instead of generic order wording where it matters most.
+
+### Seller Home & Dashboard
+- 🏠 **Smarter home refresh** — the seller home dashboard now refreshes automatically when returning from details pages, so the latest booking and order state is visible without manual reloads.
+- 🔄 **Cleaner return flow** — moving between home, orders, and booking details feels more responsive and up to date.
+- ⏰ **Upcoming visit visibility** — ongoing and upcoming bookings are easier to scan from the seller home screen with clearer timing cues.
+
+### Reminder & Timing Improvements
+- 🔔 **More reliable seller reminders** — scheduled service reminders now trigger more consistently for sellers, especially around accepted bookings and upcoming visits.
+- 🕒 **More accurate booking times** — booking schedule handling is now more reliable for time-based features, reducing timing drift and improving confidence in reminders and visit deadlines.
+- 🚨 **Stronger live reminder flow** — sellers are more likely to see the right reminder state while actively using the app.
+
+### Booking Details & Actions
+- 📍 **Better visit context** — booking details now surface visit timing, destination, and customer actions more clearly for service-based flows.
+- ▶️ **Start Visit flow improvements** — moving from reminder state into the active visit experience is smoother and more dependable.
+- 📋 **Improved status clarity** — accepted, ongoing, and completed booking states are easier to understand at a glance.
+
+### Platform Readiness
+- 📱 **Improved iPhone readiness** — seller app release readiness improved for iPhone users, with stronger support for permissions-sensitive experiences.
+- 🛡 **More dependable release quality** — booking, reminder, and seller-flow polish improved to support smoother production rollouts.
+
+---
+
+## 🏁 Expendefy 2.1 — by the Numbers
+
+| | |
+|---|---|
+| **Focus** | Service bookings, seller reminders, dashboard freshness |
+| **Seller improvements** | Booking flow, reminder reliability, home refresh, clearer visit actions |
+| **Time-sensitive improvements** | Booking schedules, visit deadlines, reminder timing |
+| **Release quality** | Better iPhone readiness and smoother seller production experience |
 
 ---
 
