@@ -2,6 +2,46 @@
 
 > Multi-tenant e-commerce platform — white-label ready for any brand.
 
+# Version 2.2
+
+> **Released:** May 2026 – May 2026
+> AI-assisted catalog creation arrives. Faster product writeups, generated visuals, smarter category assets, and reusable preferences help teams publish storefront-ready content with less manual work.
+
+---
+
+## AI Content Creation & Catalog Publishing — May 2026
+
+### AI Writing Assistant
+- ✍️ **AI-generated product and service descriptions** — teams can generate polished listing descriptions directly while creating or editing catalog items.
+- 🧠 **Context-aware writing** — generated copy adapts to the listing context, helping descriptions feel more relevant instead of generic.
+- 🔁 **Safe replace flow** — existing descriptions can be reviewed before being replaced, making AI-assisted editing easier to trust.
+
+### AI Visual Generation
+- 🖼 **AI-generated product image sets** — listings can now get a ready-to-use multi-image visual set instead of relying only on manual uploads.
+- 🎨 **AI-generated category artwork** — categories can generate fresh visual tiles to speed up storefront setup and refreshes.
+- 🧭 **AI-generated top-bar icons** — top navigation categories can generate more relevant icon suggestions for faster setup.
+
+### Reusable AI Preferences
+- ⚙️ **Saved generation preferences** — teams can keep their preferred direction, tone, and styling choices for repeat AI runs.
+- 📎 **Reference-image guided generation** — uploaded visual references can guide AI output for closer alignment with the intended look.
+- 🪄 **Faster repeat workflows** — generating, refining, and reusing content now feels quicker across both new and existing catalog items.
+
+### Better Catalog Velocity
+- 🚀 **Quicker catalog publishing** — product teams can move from blank fields to storefront-ready content much faster.
+- 🛍 **Better storefront consistency** — written and visual assets are easier to keep aligned across products, services, and categories.
+- ✨ **Less manual creative work** — routine content creation steps now take fewer repetitive edits.
+
+---
+
+## 🏁 Expendefy 2.2 — by the Numbers
+
+| | |
+|---|---|
+| **Focus** | AI-assisted catalog creation and faster publishing |
+| **Writing improvements** | Product and service description generation |
+| **Visual improvements** | Product image sets, category artwork, top-bar icons |
+| **Workflow improvements** | Saved preferences, reference-guided generation, faster repeat publishing |
+
 ---
 # Version 2.1
 
