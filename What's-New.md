@@ -1,6 +1,148 @@
-# 🚀 What's New — Expendefy
+# 🚀 What's New — 1D2C
 
 > Multi-tenant e-commerce platform — white-label ready for any brand.
+
+# Version 2.3
+
+> **Released:** May 2026 – June 2026
+> AI moves from catalog creation into full-funnel marketing. Smarter pricing controls, local availability checks, richer product pages, and stronger release infrastructure help brands sell more precisely and ship more confidently.
+
+---
+
+## AI Marketing, Campaigns & Creative Automation — June 2026
+
+### AI-Powered Advertising
+- 🎯 **Ad generation for campaigns** — marketing teams can generate ad creatives directly inside the admin panel, cutting design dependency for promotional pushes.
+- 🖼 **AI Poster Generation Studio** — full poster layouts generated from product imagery and campaign intent, ready for social and print.
+- 📱 **Social media automation** — schedule and generate content for social channels without leaving the admin dashboard.
+- 🎠 **AI banner generation for sliders** — homepage and promotional banners created on demand with AI-assisted composition.
+- ⚡ **Smart generation controls** — stop and refine generation mid-run; tooltips guide marketers when a full campaign set is about to be generated.
+
+### Smarter Discount & Commission Workflows
+- 🧠 **AI-assisted commission rates** — suggest and populate commission structures by user type, item category, and product segment.
+- 🧮 **AI-assisted discount creation** — discount rules get faster draft suggestions so pricing teams spend less time in forms.
+- 🔒 **Guided AI replace** — existing rates and discounts are previewed before AI-generated values overwrite them.
+
+---
+
+## Pricing Transparency & Seller Economics — June 2026
+
+### Vendor & Seller Pricing
+- 🏷 **Vendor Price field** — admins can record the vendor-facing cost separately from the customer-facing price for clearer margin tracking.
+- 🏷 **Seller Price field** — a dedicated seller price layer in product management helps multi-tier marketplaces track who earns what.
+- ✅ **Validation-aware inputs** — price fields enforce sensible ranges and are gated behind settings toggles so teams enable them only when needed.
+
+### Commission Rate Engine
+- 📊 **Commission by user type** — different commission percentages for buyers, resellers, or wholesale accounts.
+- 📦 **Commission by item and category** — fine-grained rules so high-margin categories and specific products carry their own rates.
+- 🛒 **Live cart reflection** — buyers see commission-adjusted totals in real time as they build their cart.
+
+---
+
+## Local Availability & Delivery Control — May 2026
+
+### Pincode-Based Service Areas
+- 📍 **Availability check by pincode** — buyers enter their delivery pincode to confirm whether the store serves their area before they shop.
+- 🚫 **Unavailable-area banner** — a polite, on-screen message tells visitors when their location is outside the serviceable zone.
+- 🛒 **Cart-level enforcement** — the cart and checkout verify the delivery address against the serviceable pincodes so no unfulfillable orders slip through.
+- 📋 **Address-change recheck** — changing a saved address triggers an instant re-validation so availability stays accurate.
+
+---
+
+## Booking & Scheduling Refinements — May 2026
+
+### Smarter Appointment Controls
+- 📅 **Custom calendar picker** — a purpose-built calendar replaces the native picker for a more branded booking experience.
+- ⏱ **30-minute interval time slots** — service bookings now snap to clean half-hour increments for more predictable scheduling.
+- 🔔 **Clearer booking timeline** — sellers and buyers both see a cleaner sequence of appointment times with less ambiguity.
+
+---
+
+## Product Page & Cart Experience — May 2026
+
+### Web-Storefront Parity
+- 🖥 **Unified product page design** — the web buyer product page now visually mirrors the mobile app with category chips, entity tags, and a modern image viewer.
+- 🏷 **Category & entity chips** — product pages surface taxonomy chips with hierarchy-aware styling and tap-friendly sizing.
+- 🌫 **Transparent app bar** — the product header fades into the hero imagery for a more immersive scroll experience.
+- 🖼 **Hero overlay enhancements** — image galleries, zoom, and overlay chips behave consistently across mobile and web.
+
+### Cart & Checkout Polishing
+- 🛒 **Floating cart summary** — a lightweight cart recap floats on product and price-selector screens so buyers never lose track of their running total.
+- 📌 **View Cart bar** — persistent "View Cart" call-to-action on product detail and price-variant pages removes extra taps.
+- 🔘 **Dynamic action buttons** — Add to Cart, Buy Now, and out-of-stock labels are configurable per brand from the UI editor.
+- 📦 **Out-of-stock awareness** — variant selectors clearly mark unavailable combinations so buyers don't hit dead ends.
+
+---
+
+## Subscription & Billing Improvements — May 2026
+
+### Razorpay-Powered Billing
+- 💳 **Razorpay integration** — subscription and plan payments now flow through Razorpay for smoother checkout and wider payment-method support.
+- 🧾 **Invoice links** — every billing action surfaces a direct invoice link so finance teams stay organised.
+- 📋 **Cleaner plans layout** — subscription tiers are easier to compare with clearer tab segmentation and billing notices.
+
+---
+
+## Admin Productivity & Mobility — May 2026
+
+### Batch Creative Tools
+- 🎨 **Expanded AI image workflows** — generate product images in batches with broader attribute control and faster turnaround.
+- ✂️ **Background removal** — admins can strip backgrounds from product photos directly in the panel for cleaner catalog assets.
+
+### Richer Editing
+- 📝 **Upgraded rich-text editor** — product descriptions use a more stable, flexible editor with better formatting controls and faster load times.
+- 📱 **Mobile-friendly admin views** — commission-rate screens, category managers, and data tables adapt gracefully to smaller screens.
+- 📥 **Mobile import actions** — admins can trigger product imports from mobile devices without switching to desktop.
+
+---
+
+## Platform Trust & Analytics — May 2026
+
+### Buyer & Seller Trust
+- 🗑 **Account deletion** — buyers and sellers can permanently delete their accounts and associated data from the profile screen.
+- 🔔 **In-app update prompts** — the buyer app detects available updates and nudges users to stay on the latest version.
+
+### Marketing Attribution
+- 📈 **Facebook attribution tracking** — registration flows capture Facebook click IDs and pixel values for clearer ad-spend attribution.
+- 📊 **PostHog analytics** — product behaviour and funnel events stream into PostHog for deeper insight into buyer journeys.
+
+---
+
+## iOS Readiness & Release Quality — May 2026
+
+### Stronger iOS Foundation
+- 🍎 **Dynamic iOS identifiers** — each white-label brand builds with its own iOS bundle identifier automatically; no manual project edits per release.
+- 🔄 **CI build automation** — Codemagic workflows handle iOS signing and assembly so releases ship faster and more predictably.
+- 🔔 **Firebase push on iOS** — seller, buyer, and admin apps receive push notifications natively on iPhones with proper Firebase configuration.
+
+### Storefront Polish
+- 🌐 **Per-browser favicon branding** — the web store serves the correct brand favicon based on the visitor's browser context.
+- 🔍 **Safari preview reliability** — store preview links now stay alive reliably in Safari without timing out or showing stale states.
+
+---
+
+## Quality Assurance — May 2026
+
+### Automated Testing
+- 🧪 **On-device UI integration tests** — automated buyer-app tests run directly on device simulators to catch layout and interaction regressions early.
+- 🔌 **Live API login tests** — authentication and session flows are validated against real backend endpoints in continuous checks.
+- ✅ **Functional test coverage** — core buyer journeys — home, search, product, cart, and checkout — are under automated regression coverage.
+
+---
+
+## 🏁 1D2C 2.3 — by the Numbers
+
+| | |
+|---|---|
+| **Focus** | AI marketing, pricing control, local availability, and release quality |
+| **AI expansion** | Ads, posters, social automation, banners, commission/discount drafting |
+| **Pricing improvements** | Vendor/seller price fields, commission engine, cart-adjusted totals |
+| **Availability improvements** | Pincode checks, address recheck, cart enforcement |
+| **Release quality** | iOS CI automation, Firebase push, on-device tests, Safari stability |
+
+---
+
+---
 
 # Version 2.2
 
