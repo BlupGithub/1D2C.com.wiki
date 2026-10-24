@@ -548,4 +548,4 @@
 
 ---
 
-*Built with ❤️ by the Expendefy team.*
+*Built with ❤️ by the 1D2C team.*
