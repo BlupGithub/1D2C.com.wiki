@@ -1,5 +1,104 @@
 # 🚀 What's New — 1D2C
 
+
+# Version 2.4
+
+> **Released:** July 2026 – October 2026
+> More freedom to design your storefront, richer product choices, and clearer order management. AI-assisted styling, flexible payments, and a guided setup experience help brands build and run their stores with greater control.
+>
+> October highlights cover updates through **24 October 2026**.
+
+---
+
+## Guided Setup, Store Styling & Order Control — October 2026
+
+### A Clearer Start for Store Owners
+- 🧭 **Guided setup dashboard** — a refreshed home screen brings store setup steps and progress together so owners can see what to complete next.
+- 📋 **Step-by-step setup panels** — focused guidance helps teams work through store configuration without losing their place.
+- 🕒 **Recent activity at a glance** — a dedicated activity card makes it easier to catch up on recent store actions.
+
+### More Personal Storefronts
+- 🌙 **Improved dark appearance** — clearer text, surfaces, and controls make dark storefronts easier to browse.
+- 🎨 **Independent Home tab styling** — give individual Home tabs their own page appearance while keeping the store's shared branding consistent.
+- 🗂 **More category styling controls** — refine category presentation from the editor to better match your catalog and brand.
+- 🏅 **Product trust badges** — highlight reassuring product information directly on the product page.
+- 🚗 **Vehicle registration lookup** — shoppers can look up vehicle details to support vehicle-based product discovery.
+
+### Clearer Fulfilment & Buyer Updates
+- 🚚 **Shipment and pickup controls** — manage shipment actions and pickup progress from the order workspace with clearer next steps.
+- 📍 **Shipment tracking in the admin panel** — inspect tracking information alongside the order instead of switching between screens.
+- 🔄 **Clearer order status summaries** — teams and buyers get more consistent order updates and easier-to-read event times.
+- 🔔 **Fewer stale order alerts** — vendor and delivery notifications better account for orders that have already changed state.
+
+---
+
+## Product Discovery & Storefront Refinements — September 2026
+
+### Better Product Browsing
+- 🔗 **Readable product links** — cleaner product URLs make listings easier to share and support search-friendly storefronts.
+- 🖼 **Expanded product image viewing** — shoppers can open product imagery in a dedicated viewer for a closer look.
+- 👆 **Improved gallery gestures** — smoother media swiping makes browsing product images more comfortable on touch devices.
+- 🏷 **Refined variant presentation** — clearer variant layouts help shoppers compare the available product choices.
+
+### Everyday Editing Improvements
+- 🎨 **More product and cart styling controls** — refine pricing, cards, and cart presentation to keep the shopping journey visually consistent.
+- 🧠 **AI-assisted category and attribute editing** — creative assistance extends into more catalog setup tasks.
+- 🖱 **Smoother admin scrolling** — longer admin screens are more comfortable to navigate.
+
+---
+
+## AI Store Design, Editorial Sections & Payments — August 2026
+
+### Design a More Expressive Store
+- 🪄 **AI-assisted theme editing** — describe the look you want and use AI assistance to refine the storefront's appearance.
+- 🎨 **AI palette assistance** — explore coordinated colors to bring a more consistent visual direction to your store.
+- 📰 **Editorial homepage sections** — build richer pages with featured products, split heroes, announcement strips, newsletter signup sections, press logos, and video banners.
+- 🎬 **Story showcase section** — give brand stories and visual content their own space on the storefront.
+
+### Payments & Operations
+- 💳 **Razorpay checkout integration** — offer buyers an additional online payment option through store payment settings.
+- 🧾 **Clearer payment reconciliation** — improved order and payment handling helps buyers follow the result of checkout more reliably.
+- 📍 **Improved address selection** — better address management and location lookup make choosing a delivery destination easier.
+- 🛵 **Delivery partner management** — improved rider assignment controls help teams coordinate fulfilment.
+- 📱 **Mobile admin access** — a dedicated mobile admin experience brings store management within easier reach on the go.
+
+---
+
+## Flexible Catalogs, Video Banners & Business Checkout — July 2026
+
+### Richer Product Choices
+- 🏷 **Visual pricing variants** — show variant images and pricing type labels so buyers can recognise the option they need more quickly.
+- 📐 **Flexible variant layouts** — adjust variant presentation and sizing to suit different catalogs.
+- 🧩 **Optional quantity controls** — support listings where a quantity selector is unnecessary.
+- 🛠 **Service-friendly wording** — tailor product and action labels for appointment and service-based stores.
+
+### More Control Over the Homepage
+- 🎥 **Video banners** — add video to promotional sliders for a more engaging storefront introduction.
+- 📌 **Flexible banner placement** — choose where sliders appear to better support your page layout.
+- 🗂 **Category grid proportions** — adjust category tile shapes and personalise the All tab to suit your storefront.
+
+### Business Ordering & Invoices
+- 📋 **Purchase order numbers** — buyers can attach a PO number at checkout for easier business purchasing.
+- 🧾 **Clearer order tax and payment details** — order views surface buyer tax information, payment mode, and a clearer tax breakdown.
+- 🏷 **HSN code assistance** — autocomplete helps catalog teams enter product classification codes with less manual effort.
+- 📄 **Invoice visibility controls** — store owners can control buyer invoice access with fulfilment-aware availability.
+
+---
+
+## 🏁 1D2C 2.4 — by the Numbers
+
+| | |
+|---|---|
+| **Period covered** | 4 months: July–October 2026 |
+| **Store design** | AI theme assistance, editorial sections, video banners, independent Home tab styling |
+| **Catalog improvements** | Visual pricing variants, flexible layouts, service labels, vehicle lookup |
+| **Checkout improvements** | Additional payment integration, PO numbers, clearer tax and payment details |
+| **Operations** | Guided setup, rider assignment, shipment controls, tracking, clearer order updates |
+
+---
+
+---
+
 > Multi-tenant e-commerce platform — white-label ready for any brand.
 
 # Version 2.3
